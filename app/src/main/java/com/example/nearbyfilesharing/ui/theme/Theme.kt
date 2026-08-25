@@ -8,70 +8,94 @@ import androidx.compose.runtime.Composable
 import androidx.compose.ui.graphics.Color
 
 private val LightColorScheme = lightColorScheme(
-    primary = Green40,
+
+    // Primary — #2962FF
+    primary = BluePrimary40,
     onPrimary = Color.White,
-    primaryContainer = GreenContainer40,
-    onPrimaryContainer = Color(0xFF002111),
+    primaryContainer = BluePrimaryContainer40,
+    onPrimaryContainer = Color(0xFF00134A),
 
-    secondary = Teal40,
+    // Secondary — #47526E
+    secondary = Slate40,
     onSecondary = Color.White,
-    secondaryContainer = TealContainer40,
-    onSecondaryContainer = Color(0xFF0C1F14),
+    secondaryContainer = SlateContainer40,
+    onSecondaryContainer = Color(0xFF101A33),
 
-    tertiary = Blue40,
+    // Tertiary — #2E7D32
+    tertiary = Green40,
     onTertiary = Color.White,
-    tertiaryContainer = BlueContainer40,
-    onTertiaryContainer = Color(0xFF001F28),
+    tertiaryContainer = GreenContainer40,
+    onTertiaryContainer = Color(0xFF002204),
 
+    // Error
     error = Error40,
     onError = Color.White,
     errorContainer = ErrorContainer40,
     onErrorContainer = Color(0xFF410002),
 
+    // Background
     background = LightBackground,
     onBackground = LightOnBackground,
 
+    // Surface
     surface = LightSurface,
     onSurface = LightOnSurface,
 
+    // Surface Variant
     surfaceVariant = LightSurfaceVariant,
     onSurfaceVariant = LightOnSurfaceVariant,
 
+    // Outline
     outline = LightOutline
 )
 
+
+// ============================================================
+// Dark Color Scheme
+// ============================================================
+
 private val DarkColorScheme = darkColorScheme(
-    primary = Green80,
-    onPrimary = Color(0xFF003920),
-    primaryContainer = GreenContainer80,
-    onPrimaryContainer = Color(0xFF86FBBA),
 
-    secondary = Teal80,
-    onSecondary = Color(0xFF213528),
-    secondaryContainer = TealContainer80,
-    onSecondaryContainer = Color(0xFFD1E8D5),
+    // Primary — Blue
+    primary = BluePrimary80,
+    onPrimary = Color(0xFF002A75),
+    primaryContainer = BluePrimaryContainer80,
+    onPrimaryContainer = Color(0xFFDCE1FF),
 
-    tertiary = Blue80,
-    onTertiary = Color(0xFF053542),
-    tertiaryContainer = BlueContainer80,
-    onTertiaryContainer = Color(0xFFC0E9FA),
+    // Secondary — Slate
+    secondary = Slate80,
+    onSecondary = Color(0xFF27314B),
+    secondaryContainer = SlateContainer80,
+    onSecondaryContainer = Color(0xFFD9E2FF),
 
+    // Tertiary — Green
+    tertiary = Green80,
+    onTertiary = Color(0xFF003A05),
+    tertiaryContainer = GreenContainer80,
+    onTertiaryContainer = Color(0xFFC8FFBF),
+
+    // Error
     error = Error80,
     onError = Color(0xFF690005),
     errorContainer = ErrorContainer80,
-    onErrorContainer = Error80,
+    onErrorContainer = Color(0xFFFFDAD6),
 
+    // Background
     background = DarkBackground,
     onBackground = DarkOnBackground,
 
+    // Surface
     surface = DarkSurface,
     onSurface = DarkOnSurface,
 
+    // Surface Variant
     surfaceVariant = DarkSurfaceVariant,
     onSurfaceVariant = DarkOnSurfaceVariant,
 
+    // Outline
     outline = DarkOutline
 )
+
 
 @Composable
 fun NearbyFileSharingTheme(
